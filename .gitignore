@@ -8,8 +8,6 @@ dist/
 data/
 
 # Environment variables — contain secrets (DB passwords, JWT keys); never commit
-.env
-.env.local
 .env.*.local
 
 # Logs — runtime output, not source code
@@ -22,8 +20,12 @@ npm-debug.log*
 Thumbs.db
 
 # Editor/IDE settings — personal preference, not project code
-.vscode/
 .idea/
 
 # Test coverage output — generated, not source
 coverage/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
